@@ -14,6 +14,7 @@ prediction, dimension reduction, clustering, and supervised learning.
 | [Random Forest](../topic/sadie-bucco-random-forest/) | Sadie Bucco | Ensemble Classification. |
 | [Gradient Boosting](../topic/kiani-gradient-boosting/) | Ismail Kiani | Sequential ensemble learning for regression. |
 | [Principal Component Analysis (PCA)](../topic/chok-pca/) | Isaac Chok | Dimension reduction. |
+| [Multidimensional Scaling](../topic/hartman-mds/) | Mikaela Hartman | Dimension reduction. |
 The decision-tree presentation fits a small classifier using request fields
 available at creation, compares it with a majority baseline, and explains
 why accuracy alone can hide missed Illegal Parking requests.
@@ -34,6 +35,11 @@ improves on single decision trees through bootstrapping and feature
 subsampling. It walks through a classification example in Python using NYC 311
 Service Request data, covering evaluation metrics and grid search tuning, and
 closes with the method's key limitations.
+
+The multidimensional scaling presentation introduces multidimensional scaling,
+a tool for modeling high-dimensional pairwise data in a low-dimensional space.
+It includes one low-dimensional and one high-dimensional example of metric
+multidimensional scaling and discusses limitations of the method.
 
 The gradient boosting presentation explains how decision trees
 sequentially correct prediction errors. It demonstrates the method
